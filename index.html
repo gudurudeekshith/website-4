@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 - Portfolio & Apps</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>My Portfolio</h1>
+
+    <section class="card">
+        <h2>About Me</h2>
+        <p>I am a web development intern learning HTML, CSS, and JavaScript.</p>
+    </section>
+
+    <section class="card">
+        <h2>My Projects</h2>
+        <ul>
+            <li>Task 1 - Basic Webpage</li>
+            <li>Task 2 - Form & ToDo</li>
+            <li>Task 3 - Quiz & API</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <h1>To-Do List (Saved)</h1>
+
+    <section class="card">
+        <input type="text" id="todoInput" placeholder="Enter task">
+        <button onclick="addTodo()">Add</button>
+        <ul id="todoList"></ul>
+    </section>
+
+    <hr>
+
+    <h1>Products</h1>
+
+    <section class="card">
+        <select id="filter" onchange="filterProducts()">
+            <option value="all">All</option>
+            <option value="low">Price < 500</option>
+            <option value="high">Price ≥ 500</option>
+        </select>
+
+        <div id="productList"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
